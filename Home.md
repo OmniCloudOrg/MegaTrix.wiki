@@ -1,1 +1,6 @@
-Welcome to the MegaTrix wiki!
+# MegaTrix Documentation
+
+This wiki contains automatically generated documentation from the Rust codebase.
+
+## Modules
+
